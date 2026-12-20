@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="KitapDataSet" targetNamespace="http://tempuri.org/KitapDataSet.xsd" xmlns:mstns="http://tempuri.org/KitapDataSet.xsd" xmlns="http://tempuri.org/KitapDataSet.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="KitapDataSet" msdata:IsDataSet="true" msdata:UseCurrentLocale="true" msprop:EnableTableAdapterManager="true" msprop:Generator_UserDSName="KitapDataSet" msprop:Generator_DataSetName="KitapDataSet">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="Kitaplar" msprop:Generator_RowEvHandlerName="KitaplarRowChangeEventHandler" msprop:Generator_RowDeletedName="KitaplarRowDeleted" msprop:Generator_RowDeletingName="KitaplarRowDeleting" msprop:Generator_RowEvArgName="KitaplarRowChangeEvent" msprop:Generator_TablePropName="Kitaplar" msprop:Generator_RowChangedName="KitaplarRowChanged" msprop:Generator_RowChangingName="KitaplarRowChanging" msprop:Generator_TableClassName="KitaplarDataTable" msprop:Generator_RowClassName="KitaplarRow" msprop:Generator_TableVarName="tableKitaplar" msprop:Generator_UserTableName="Kitaplar">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="KitapAdi" msprop:Generator_ColumnPropNameInRow="KitapAdi" msprop:Generator_ColumnPropNameInTable="KitapAdiColumn" msprop:Generator_ColumnVarNameInTable="columnKitapAdi" msprop:Generator_UserColumnName="KitapAdi" type="xs:string" minOccurs="0" />
+              <xs:element name="Yazar" msprop:Generator_ColumnPropNameInRow="Yazar" msprop:Generator_ColumnPropNameInTable="YazarColumn" msprop:Generator_ColumnVarNameInTable="columnYazar" msprop:Generator_UserColumnName="Yazar" type="xs:string" minOccurs="0" />
+              <xs:element name="ToplamSayfa" msprop:Generator_ColumnPropNameInRow="ToplamSayfa" msprop:Generator_ColumnPropNameInTable="ToplamSayfaColumn" msprop:Generator_ColumnVarNameInTable="columnToplamSayfa" msprop:Generator_UserColumnName="ToplamSayfa" type="xs:string" minOccurs="0" />
+              <xs:element name="OkunanSayfa" msprop:Generator_ColumnPropNameInRow="OkunanSayfa" msprop:Generator_ColumnPropNameInTable="OkunanSayfaColumn" msprop:Generator_ColumnVarNameInTable="columnOkunanSayfa" msprop:Generator_UserColumnName="OkunanSayfa" type="xs:string" minOccurs="0" />
+              <xs:element name="Durum" msprop:Generator_ColumnPropNameInRow="Durum" msprop:Generator_ColumnPropNameInTable="DurumColumn" msprop:Generator_ColumnVarNameInTable="columnDurum" msprop:Generator_UserColumnName="Durum" type="xs:string" minOccurs="0" />
+              <xs:element name="OkumaYuzdesi" msprop:Generator_ColumnPropNameInRow="OkumaYuzdesi" msprop:Generator_ColumnPropNameInTable="OkumaYuzdesiColumn" msprop:Generator_ColumnVarNameInTable="columnOkumaYuzdesi" msprop:Generator_UserColumnName="OkumaYuzdesi" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>
